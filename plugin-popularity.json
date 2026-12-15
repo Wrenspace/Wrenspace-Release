@@ -1,176 +1,176 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T03:08:22.446Z",
+  "generatedAt": "2026-12-15T03:08:16.780Z",
   "windowDays": 30,
   "totalDevices": 4,
   "plugins": {
     "agent-teams": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "api": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "apollo": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "browser": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "canvas": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "companion": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "coordinator": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "diagram": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "events": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "fal": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "flora": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "focus-inbox": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "git-manager": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "higgsfield": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "live-streamer": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "loops": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "memory": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "metrics": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "minutes": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "missions": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "mobile-dev": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "narrator": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "notepad": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "observers": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "projects": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "prompt-hydrator": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "quality-assurance": {
-      "score": 0.4615,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "recorder": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "remote": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "secrets-vault": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "security": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "skills": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "slack": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "snip": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "socials": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "ssh": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "stripe-payments": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "tasks": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "testing": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "vidiq": {
-      "score": 0.3846,
-      "samples": 3
+      "score": 0.4167,
+      "samples": 2
     },
     "voice": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     },
     "workspace": {
-      "score": 0.6154,
-      "samples": 3
+      "score": 0.5833,
+      "samples": 2
     }
   }
 }
